@@ -419,6 +419,7 @@
       igDots.classList.toggle("hidden", cabe); $("ig-dica").classList.toggle("hidden", cabe);
       var a = igAtual();
       Array.prototype.forEach.call(igDots.children, function (b, k) { b.classList.toggle("on", k === a); });
+      var cont = $("ig-cont"); if (cont) cont.textContent = (a + 1) + " de " + cards.length;
     }
     // setas: um vídeo por clique; no fim volta ao primeiro (e vice-versa)
     function igIr(passo) {
@@ -430,6 +431,14 @@
     }
     $("ig-prev").addEventListener("click", function () { igIr(-1); });
     $("ig-next").addEventListener("click", function () { igIr(1); });
+    // barra de setas do celular (fica presa no topo enquanto a pessoa vê o vídeo)
+    document.querySelectorAll("[data-ig-passo]").forEach(function (bt) {
+      bt.addEventListener("click", function () {
+        igIr(+bt.getAttribute("data-ig-passo"));
+        var area = document.querySelector(".ig-area");
+        if (area && area.getBoundingClientRect().top < 0) area.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
     igTrack.addEventListener("scroll", function () { requestAnimationFrame(igUpdate); }, { passive: true });
     igTrack.addEventListener("keydown", function (e) { if (e.key === "ArrowRight") igIr(1); if (e.key === "ArrowLeft") igIr(-1); });
     window.addEventListener("resize", igUpdate);

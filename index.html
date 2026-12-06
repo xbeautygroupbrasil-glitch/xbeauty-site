@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/site.css?v=20261204144743" />
+  <link rel="stylesheet" href="css/site.css?v=20261205225810" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -117,7 +117,12 @@
           <p class="reveal mt-4 text-[17px] text-zinc-600">Donas e donos de salão contam, com as próprias palavras, o que mudou depois da XBEAUTY.</p>
         </div>
 
-        <div class="relative mt-12">
+        <div class="ig-barra" aria-label="Passar os depoimentos">
+          <button type="button" data-ig-passo="-1" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span id="ig-cont" aria-live="polite">1 de 4</span>
+          <button type="button" data-ig-passo="1" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="relative mt-12 ig-area">
           <div id="ig-track" class="ig-track" tabindex="0" aria-label="Carrossel de vídeos de depoimento"></div>
           <button type="button" id="ig-prev" aria-label="Depoimento anterior" class="ig-nav ig-prev hidden"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
           <button type="button" id="ig-next" aria-label="Próximo depoimento" class="ig-nav ig-next hidden"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -125,7 +130,11 @@
         <div id="ig-dots" class="mt-6 flex justify-center gap-2.5"></div>
         <p id="ig-dica" class="mt-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 hidden">Use as setas ou arraste para ver mais</p>
 
-        <div class="reveal mt-10 text-center">
+        <div class="mt-6 text-center">
+          <a href="depoimentos.html" class="ig-todos">Ler todos os depoimentos <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <div class="reveal mt-8 text-center">
           <button type="button" data-open-audit data-magnet class="rounded-full bg-flame px-8 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-ember">Quero esse resultado no meu salão</button>
         </div>
       </div>
@@ -566,10 +575,10 @@
     </div>
   </div>
 
-  <script src="js/config.js?v=20261204144743"></script>
-  <script src="js/site.js?v=20261204144743"></script>
-  <script src="js/whats.js?v=20261204144743"></script>
-  <script src="js/analytics.js?v=20261204144743"></script>
-  <script src="js/insta.js?v=20261204144743"></script>
+  <script src="js/config.js?v=20261205225810"></script>
+  <script src="js/site.js?v=20261205225810"></script>
+  <script src="js/whats.js?v=20261205225810"></script>
+  <script src="js/analytics.js?v=20261205225810"></script>
+  <script src="js/insta.js?v=20261205225810"></script>
 </body>
 </html>
