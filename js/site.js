@@ -431,12 +431,10 @@
     }
     $("ig-prev").addEventListener("click", function () { igIr(-1); });
     $("ig-next").addEventListener("click", function () { igIr(1); });
-    // barra de setas do celular (fica presa no topo enquanto a pessoa vê o vídeo)
+    // setas do celular (logo abaixo do vídeo)
     document.querySelectorAll("[data-ig-passo]").forEach(function (bt) {
       bt.addEventListener("click", function () {
         igIr(+bt.getAttribute("data-ig-passo"));
-        var area = document.querySelector(".ig-area");
-        if (area && area.getBoundingClientRect().top < 0) area.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
     igTrack.addEventListener("scroll", function () { requestAnimationFrame(igUpdate); }, { passive: true });
