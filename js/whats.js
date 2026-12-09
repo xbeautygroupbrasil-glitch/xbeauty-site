@@ -3,7 +3,7 @@
   "use strict";
   var CFG = window.XBEAUTY || {};
   var WA = CFG.whatsapp || "5511973215736";
-  var FALA = "Olá, eu sou Carla. Qualquer dúvida pode me perguntar, eu estou aqui 24 horas por dia para te ajudar!";
+  var FALA = "Olá, eu sou Carla. Qualquer dúvida, pode me perguntar: estou aqui 24 horas por dia para te ajudar!";
   var TEXTO_WA = "Olá, Carla! Vim pelo site da XBEAUTY e tenho uma dúvida.";
   var CHAVE = "xb-carla-vista";
 

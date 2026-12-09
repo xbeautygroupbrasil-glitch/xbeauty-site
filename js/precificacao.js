@@ -292,7 +292,7 @@
     var al = [], ok = res.filter(function (r) { return !r.invalido; });
     var prej = ok.filter(function (r) { return r.atual && r.lucroAtual < 0; }), baixo = ok.filter(function (r) { return r.atual && r.lucroAtual >= 0 && r.atual + 0.005 < r.preco; });
     if (prej.length) al.push(["Serviços com prejuízo: " + prej.map(function (r) { return r.nome; }).join(", "), "Cada vez que esses serviços são feitos pelo preço de hoje, o salão paga para trabalhar. São os primeiros a revisar."]);
-    if (baixo.length) al.push(["Abaixo do lucro desejado: " + baixo.map(function (r) { return r.nome; }).join(", "), "Eles se pagam, mas deixam menos lucro do que você definiu. Um reajuste gradual ou revisar produtos e comissão ajuda."]);
+    if (baixo.length) al.push(["Abaixo do lucro desejado: " + baixo.map(function (r) { return r.nome; }).join(", "), "Eles se pagam, mas deixam menos lucro do que você definiu. Um reajuste gradual ou a revisão de produtos e comissão ajuda."]);
     if (!imp) al.push(["Impostos em 0%", "Se o salão emite nota ou paga Simples Nacional, os impostos saem do preço. Confirme a alíquota com o seu contador."]);
     if (!mar) al.push(["Lucro desejado em 0%", "Sem margem de lucro, o preço só cobre os custos: qualquer imprevisto vira prejuízo e o salão não tem como crescer."]);
     $("pr-alertas").innerHTML = al.map(function () { return '<div class="cf-alerta"><b></b><p></p></div>'; }).join("");
