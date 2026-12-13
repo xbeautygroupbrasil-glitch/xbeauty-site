@@ -30,6 +30,7 @@ window.XBEAUTY = {
     { post: "DgI8qnjyDcE", resumo: "De 3 processos trabalhistas ao salão protegido pela Lei do Salão-Parceiro." },
     { post: "DgDds_3S1SU", resumo: "Sem contrato, cerca de R$ 50 mil em acordo. Hoje, o patrimônio do salão está protegido." },
     { post: "DgQ1LRTyBEv", resumo: "5 anos de parceria sem nada assinado e R$ 14.256 perdidos. Hoje, a barbearia está blindada." },
+    { post: "DgsnoNVSJEH", resumo: "" },
   ],
 
   // DEPOIMENTOS REAIS DE CLIENTES (com autorização de cada um).
