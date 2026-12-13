@@ -9,6 +9,9 @@ window.XBEAUTY = {
 
   instagram: "xbeautyconsultoriapro",
 
+  // Número do Pixel da Meta (Gerenciador de Eventos). Vazio = desligado.
+  metaPixel: "",
+
   // Link do canal do YouTube (deixe "" para esconder)
   youtube: "",
 
