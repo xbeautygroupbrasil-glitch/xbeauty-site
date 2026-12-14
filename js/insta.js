@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   var CFG = window.XBEAUTY || {};
-  var WA = CFG.whatsapp || "5511973215736";
+  var WA = CFG.whatsapp || "5511917323724";
   var TEXTO = "Olá! Vi no site sobre a Blindagem X e quero saber como proteger meu salão contra autuações.";
   var CHAVE = "xb_blindagem", DIAS = 30, ESPERA = 2000;
   if (/politica-de-privacidade|blindagem-x/.test(location.pathname)) return;
