@@ -29,6 +29,7 @@ window.XBEAUTY = {
   // Para colocar mais um: copie uma linha e troque o código do post
   // (o que vem depois de instagram.com/p/ ) e o resumo.
   depoimentosInstagram: [
+    { post: "DhA2Z8nSPmr", resumo: "4 anos de parceria e, de repente, a conta de FGTS, INSS e 13º retroativos chegou de uma vez." },
     { post: "DgBE54hykhJ", resumo: "3x mais faturamento em 3 meses, com contratos blindados." },
     { post: "DgI8qnjyDcE", resumo: "De 3 processos trabalhistas ao salão protegido pela Lei do Salão-Parceiro." },
     { post: "DgDds_3S1SU", resumo: "Sem contrato, cerca de R$ 50 mil em acordo. Hoje, o patrimônio do salão está protegido." },
